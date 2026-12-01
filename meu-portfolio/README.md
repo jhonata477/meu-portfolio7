@@ -1,16 +1,82 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 💻 Portfólio — Jonata Madeira Santos
 
-Currently, two official plugins are available:
+Bem-vindo ao meu portfólio pessoal!
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Este projeto foi desenvolvido com React e tem como objetivo apresentar minha trajetória na área de tecnologia, minhas habilidades e meus projetos acadêmicos e pessoais.
 
-## React Compiler
+## 🚀 Tecnologias utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Lucide React
+- Vite
 
-## Expanding the ESLint configuration
+## 📌 Sobre o projeto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+O portfólio apresenta:
+
+- Apresentação pessoal
+- Sobre mim
+- Habilidades em desenvolvimento
+- Projetos desenvolvidos
+- Informações de contato
+
+## 🎨 Design
+
+- Tema escuro
+- Detalhes em verde neon
+- Layout responsivo
+- Animações e efeitos visuais
+
+## 👨‍💻 Sobre mim
+
+**Jonata Madeira Santos**
+
+Estudante de Análise e Desenvolvimento de Sistemas na Universidade CEUMA.
+
+Atualmente estou desenvolvendo meus conhecimentos em programação e desenvolvimento web.
+
+## 🔗 Contatos
+
+- GitHub: https://github.com/jhonata477
+- LinkedIn: https://www.linkedin.com/in/jonata-madeira-santos-192787308/
+- E-mail: jonatamadeirasantos@gmail.com
+
+## ⚙️ Como executar o projeto
+
+Clone o repositório:
+
+```bash
+git clone URL_DO_SEU_REPOSITORIO
+```
+
+Entre na pasta:
+
+```bash
+cd meu-portfolio
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Execute o projeto:
+
+```bash
+npm run dev
+```
+
+Para gerar a versão de produção:
+
+```bash
+npm run build
+```
+
+---
+
+Desenvolvido por **Jonata Madeira Santos** 💚
